@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Expense tracker</title>
+</head>
+<body>
+    <div class="container">
+         <span class="dark-theme tooltip" data-tooltip="Enable dark mode">
+            <i class="fa-solid fa-moon"></i>
+        </span>
+        <h1>Expense Tracker</h1>
+        <div class="balance-container">
+            <h2>Your balance</h2>
+            <h1 id="balance">$0.00</h1>
+            <div class="summary">
+                <div class="income">
+                    <p>income</p>
+                    <h3 id="income-amount">$0.00</h3>
+                </div>
+                <div class="expenses">
+                    <p>expenses</p>
+                    <h3 id="expense-amount">$0.00</h3>
+                </div>
+            </div>
+        </div>
+        <div class="main-content">
+            <div class="form-container">
+                <h2>Add transaction</h2>
+              <form class="transaction-form">
+                 <div class="form-group">
+                    <label for="description">Description</label>
+                    <input type="text" id="description" placeholder="Enter description..." required />
+                </div>
+                 <div class="form-group">
+                    <label for="amount">Amount</label>
+                    <input type="text" id="amount" placeholder="Enter amount..." min="1" required />
+                </div>
+                <button id="income-btn" type="submit">Add income</button>
+                <button id="expense-btn" type="submit">Add expense</button>
+
+              </form>
+            </div>
+            <div class="transaction-container">
+                <h2>Transactions</h2>
+                <ul id="transaction-list">
+                    <!-- ------dynamically insert new expense -->
+                </ul>
+            </div>
+          
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
